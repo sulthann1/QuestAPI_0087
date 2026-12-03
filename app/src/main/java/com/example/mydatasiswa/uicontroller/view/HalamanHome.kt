@@ -1,4 +1,4 @@
-package com.example.mydatasiswa.view
+package com.example.mydatasiswa.uicontroller.view
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -36,9 +36,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.mydatasiswa.R
 import com.example.mydatasiswa.modeldata.DataSiswa
 import com.example.mydatasiswa.uicontroller.route.DestinasiHome
-import com.example.mydatasiswa.viewmodel.HomeViewModel
-import com.example.mydatasiswa.viewmodel.PenyediaViewModel
-import com.example.mydatasiswa.viewmodel.StatusUiSiswa
+import com.example.mydatasiswa.uicontroller.viewmodel.HomeViewModel
+import com.example.mydatasiswa.uicontroller.viewmodel.PenyediaViewModel
+import com.example.mydatasiswa.uicontroller.viewmodel.StatusUiSiswa
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

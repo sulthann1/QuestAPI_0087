@@ -1,4 +1,4 @@
-package com.example.mydatasiswa.repositori.route
+package com.example.mydatasiswa.uicontroller.route
 
 import com.example.mydatasiswa.R
 
